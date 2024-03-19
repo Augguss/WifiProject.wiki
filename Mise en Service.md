@@ -4,6 +4,9 @@
 
 ```
 Plan physique a utiliser - 1er étage
+Analyse plan etc, définir ou on mets les AP
+Recommendation Fréquences 
 
+Config des Ubiquiti Unifi
 
 ```
