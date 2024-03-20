@@ -50,7 +50,7 @@ Data Rate : 24 Mbps = -74 dbm
 #### Câblage
 4x10m, 40m de câbles pour connecter a l'AP puis ensuite connecter a la console de jeu
 
-![image](https://github.com/CrazyKarpet/we-fist/assets/70370923/6d92c73c-c82b-46ef-84c9-571122ee2efe)
+![521-2332ge](https://github.com/Augguss/WifiProject/assets/48351164/2610736e-8a53-4f58-9ece-e1b16d7510ce)
 
 ### Prix
 
