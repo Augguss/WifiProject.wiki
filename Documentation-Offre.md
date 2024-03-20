@@ -103,6 +103,7 @@ En tant qu’administrateur, Je veux pouvoir en cas d’abus de la connexion obt
 
 ![](assets/log2.drawio.png)
 
+![WhatsApp Image 2024-03-20 à 10 24 46_ea35939b](https://github.com/Augguss/WifiProject/assets/48351164/3c973ef7-c658-4a69-ba55-0693d9433347)
 
 ### U7 - Contrôle de bande passante, 3
 En tant qu’administrateur, Je veux pouvoir garantir que les accès au wifi soient faits avec les mêmes restrictions de bande passante que le filaire (Limitation en download et uplaod) Dans un but de garantir un accès à internet optimum.
